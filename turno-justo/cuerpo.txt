@@ -1,0 +1,18 @@
+
+┌────────────────────────────────────┐
+│                                    │
+│       CALCULADORA DE TURNOS        │
+│                                    │
+│  Salario mensual                   │
+│  ┌──────────────────────────────┐  │
+│  │ $ 800                        │  │
+│  └──────────────────────────────┘  │
+│                                    │
+│  [ CALCULAR ]                      │
+│                                    │
+└────────────────────────────────────┘
+
+cuerpo mas o menos de lo que vamos a crear, es una calculadora de turnos 
+
+<<<OBJETIVO>>>
+Introducir salario + hora de entrada + hora de salida → calcular horas trabajadas y valor correspondiente.

@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+  <head>
+    <title>TUrno Justo</title>
+  </head>
+
+  <body>
+    <h1>Calculadora de turnos</h1>
+
+    <label for="sal-mensual">Pago mensual</label>
+    <input id="sal-mensual" type="number" min="0" step="0.01" />
+    <br />
+    <!-- <label for="dias-laborales">Días laborales</label> -->
+    <!-- <input id="dias-laborales" type="number" min="1" step="1" /> -->
+    <br />
+    <label for="hora-entrada">Hora y fecha de entrada</label>
+    <input id="hora-entrada" type="datetime-local" />
+    <br />
+    <label for="hora-salida">Hora y fecha de salida</label>
+    <input id="hora-salida" type="datetime-local" />
+    <br />
+    <button id="calcular">Calcular</button>
+    <div id="resultado"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
